@@ -1,1 +1,1 @@
-* menu > ciao
+* home > ciao
